@@ -1,23 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="utf-8">
+<title>Multiplication table</title>
+<script language="javascript">
+function display() {
+    var a = document.f;
+    var txt = document.getElementById("view_area").contentWindow;
 
-<style>
-
-.box {
-    width: 300px;
-    height: 300px;
-    border-style: solid ;
-    border-color: antiquewhite blue orange red;
-    ;
+    txt.document.body.innerHTML = "";
+    
+    if (a.value == "" || isNaN(a.value)) {
+        txt.document.write("<font color='red'>You must enter a number</font>");
+    } else {
+        txt.document.write("<b>Multiplication table " + a.value + ":</b><br>");
+        for(i=1; i<=10; i++) {
+            txt.document.write(a.value + " x " + i + " = " + (i*a.value) + "<br/>");
+        }
+    }
 }
-
-</style>
+</script>
 </head>
 <body>
-    <div class="box"></div>
+
+<form name="f">
+<table border="0" align="center">
+    <tr>
+        <td colspan="2" align="center">
+            <h2>MULTIPLICATION TABLE</h2>
+        </td>
+    </tr>
+    <tr>
+        <td align="right">
+            Which multiplication table that you want to display?
+        </td>
+        <td align="center">
+            <input name="value" type="text" size="5" onchange="display()" />
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <iframe id="view_area" width="230" height="250"></iframe>
+        </td>
+    </tr>
+</table>
+</form>
+
 </body>
 </html>
