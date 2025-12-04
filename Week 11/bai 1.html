@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Demo</title>
+    <style>
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Times New Roman", Times, serif; 
+        }
+
+    
+        .navbar {
+            background-color: #000;
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            padding: 15px 0; 
+        }
+
+        .navbar a {
+            text-decoration: none; 
+            color: #ff4500; 
+            font-size: 20px; 
+            font-weight: bold; 
+            margin: 0 30px; 
+            position: relative;
+            transition: color 0.3s;
+        }
+
+
+        .navbar a:hover {
+            color: #ff7f50;
+        }
+
+
+        .arrow-down {
+            font-size: 12px;
+            margin-left: 5px;
+            vertical-align: middle;
+        }
+
+    
+        .tm-sup {
+            font-size: 10px;
+            vertical-align: super;
+            margin-left: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#">Trang chủ</a>
+        <a href="#">Sách <span class="arrow-down">▼</span></a>
+        <a href="#">Tác giả <span class="tm-sup">TM</span></a>
+        <a href="#">Liên hệ</a>
+    </nav>
+
+</body>
+</html>
